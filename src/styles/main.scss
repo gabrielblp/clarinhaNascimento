@@ -1,0 +1,102 @@
+@use 'hero';
+@use 'event';
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Quicksand, sans-serif;
+    color: rgb(255, 0, 85);
+    list-style: none;
+}
+
+
+/* ===== MODAL ===== */
+
+.modal {
+    display: none; /* coméça escondido */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(3px);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.modal--active {
+    display: flex; /* aparece apenas quando ativado */
+}
+
+.modal__content {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    animation: fadeIn .3s ease;
+}
+
+.modal__title {
+    font-size: 1.8rem;
+    color: #d46b4a;
+    margin-bottom: 20px;
+}
+
+.modal__list {
+    text-align: left;
+    padding-left: 20px;
+    margin-bottom: 25px;
+
+    li {
+        margin-bottom: 8px;
+        font-size: 1.1rem;
+        color: #444;
+    }
+}
+
+.modal__close {
+    background: #d46b4a;
+    color: #fff;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: .3s ease;
+
+    &:hover {
+        background: #b85a3f;
+        transform: translateY(-3px);
+    }
+}
+
+/* animação de entrada */
+@keyframes fadeIn {
+    from { transform: translateY(30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* botão dentro do card */
+.event__button {
+    margin-top: 12px;
+    padding: 10px 20px;
+    background: rgba(253, 2, 2, 0.144);
+    color: #6d8f72;
+    font-weight: 600;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    transition: .3s ease;
+    font-size: 1rem;
+
+    &:hover {
+        background: #d46b4a;
+        color: white;
+        transform: translateY(-3px);
+    }
+}

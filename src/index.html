@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nascimento</title>    
+    <link rel="stylesheet" href="styles/main.scss">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+</head>
+<body>
+    <header class="hero">
+    <div class="container">
+        <h1>
+            <img src="./images/mushroom.png" alt="msuhroom">
+            Clarinha
+            <img src="./images/mushroom.png" alt="msuhroom">
+        </h1>
+        <h2>
+            A nossa pequena está chegando, falta <br>
+            <span id="contador"></span>
+        </h2>
+
+        <a class="hero__button" href="#informacoes">Olha nossas coisinhas</a>
+    </div>
+    </header>
+
+    <section class="event">
+    <div class="event__details">
+
+        <h2 class="event__title" id="informacoes">Informações</h2>
+
+        <ul class="event__list">
+
+            <li class="event__card">
+                <i class="event__icon bi bi-calendar-date"></i>
+                <h4 class="event__card-title">Data</h4>
+                <p class="event__card-text">19 de Março de 2026</p>
+            </li>
+
+            <li class="event__card">
+                <i class="event__icon bi bi-geo-alt"></i>
+                <h4 class="event__card-title">Local</h4>
+                <p class="event__card-text">Hospital Santo Antônio</p>
+                <p class="event__card-text">Av. Cel. Teodolino Pereira Araújo, 1395 - Centro, Araguari - MG</p>
+            </li>
+
+            <li class="event__card">
+                <i class="event__icon bi bi-balloon-heart"></i>
+                <h4 class="event__card-title">Tema</h4>
+                <p class="event__card-text">Cogumelos e Floresta</p>
+            </li>
+
+            <li class="event__card">
+                <i class="event__icon bi bi-gift"></i>
+                <h4 class="event__card-title">Presentes</h4>
+                <p class="event__card-text">Veja nossa listinha</p>
+
+                <button class="event__toggle">Abrir lista</button>
+
+                <div class="event__list-content">
+                    <ul>
+                        <li>Fraldas RN/P/M/G</li>
+                        <li>Lenços umedecidos</li>
+                        <li>Mijões 3-6M 6-9M</li>
+                        <li>Macacões 3-6M 6-9M</li>
+                        <li>Babá Eletrônica</li>
+                        <li>Babadores</li>
+                        <li>Mordedor</li>
+                    </ul>
+                </div>
+            </li>
+
+        </ul>
+    </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="./scripts/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+.hero {
+    background-image: url(../images/heroClara.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        position: relative;
+        transform: translateY(-50px);
+
+        h1 {
+            font-family: "Quicksand", cursive;
+            font-size: 4rem;
+            color: #d46b4a;
+            text-shadow: 0 3px 6px rgba(0,0,0,0.15);
+
+            display: flex;
+            align-items: center;
+            gap: 20px; // espaço entre o cogumelo e o texto
+
+            img {
+                height: 1em;   // deixa a altura igual ao tamanho da fonte
+                width: auto;   // mantém proporção
+                display: block;
+                object-fit: contain;
+            }
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            color: #6d8f72; /* verde suave */
+            background: rgba(253, 2, 2, 0.144);
+            padding: 10px 25px;
+            border-radius: 20px;
+            margin-top: 5px;
+            font-family: "Quicksand", cursive;
+        }
+
+        #contador {
+            font-weight: bold;
+            color: #d46b4a;   /* tom terroso */
+            font-family: "Quicksand", cursive;
+        }
+
+        .hero__button {
+            margin-top: 20px;
+            padding: 12px 28px;
+            background: rgba(253, 2, 2, 0.144);
+            color: #6d8f72;
+            font-weight: 600;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: all .5s ease;
+
+        &:hover {
+            background: #d46b4a;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.25);
+            }
+        }
+    }
+
+    @media (max-width: 640px) {
+    .hero {
+        height: 80vh;  // deixa menor no celular
+
+        .container {
+            transform: translateY(-20px); // sobe só um pouco
+
+            h1 {
+                font-size: 2.5rem; // diminui o texto
+                gap: 10px;
+
+                img {
+                    height: 0.9em; // acompanha a redução
+                }
+            }
+
+            h2 {
+                font-size: 1.1rem;
+                padding: 8px 18px;
+            }
+
+            .hero__button {
+                font-size: 1rem;
+                padding: 10px 20px;
+                margin-top: 15px;
+            }
+        }
+    }
+}
+}
